@@ -1,0 +1,8 @@
+[submodule "addon"]
+	path = addon
+	url = https://github.com/Perhaps-Purloined/pp_addon_manifest.git
+	branch = main
+[submodule "item"]
+	path = item
+	url = https://github.com/Perhaps-Purloined/pp_item_manifest.git
+	branch = main

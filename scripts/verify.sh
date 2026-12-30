@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root="$(git rev-parse --show-toplevel)"
+cd "$root"
+
+python3 scripts/verify_compatibility.py
+
+cargo test --manifest-path addon/Cargo.toml --locked
+cargo test --manifest-path item/Cargo.toml --locked

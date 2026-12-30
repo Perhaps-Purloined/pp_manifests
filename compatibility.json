@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "manifests": {
+    "addon": {
+      "repository": "https://github.com/Perhaps-Purloined/pp_addon_manifest",
+      "package": "pp_addon_manifest",
+      "package_version": "0.2.0"
+    },
+    "item": {
+      "repository": "https://github.com/Perhaps-Purloined/pp_item_manifest",
+      "package": "pp_item_manifest",
+      "package_version": "0.1.0"
+    }
+  }
+}
