@@ -19,6 +19,17 @@ def cargo_package(path: Path) -> tuple[str, str]:
     return name.group(1), version.group(1)
 
 
+def addon_format_version(path: Path) -> str:
+    text = (path / "src/lib.rs").read_text(encoding="utf-8")
+    version = re.search(
+        r'(?m)^pub const FORMAT_VERSION: &str = "([^"]+)";\s*$',
+        text,
+    )
+    if not version:
+        raise SystemExit(f"{path}/src/lib.rs has no FORMAT_VERSION")
+    return version.group(1)
+
+
 def git_head(path: Path) -> str:
     return subprocess.run(
         ["git", "-C", str(path), "rev-parse", "HEAD"],
@@ -47,6 +58,14 @@ for key in ("addon", "item"):
             f"{key}: compatibility.json expects {expected_version}, "
             f"but Cargo.toml declares {version}"
         )
+    if key == "addon":
+        expected_format = declaration["format_version"]
+        actual_format = addon_format_version(path)
+        if actual_format != expected_format:
+            raise SystemExit(
+                f"{key}: compatibility.json expects format {expected_format}, "
+                f"but the crate declares {actual_format}"
+            )
     subprocess.run(
         ["git", "-C", str(path), "diff", "--exit-code", "--quiet"],
         check=True,

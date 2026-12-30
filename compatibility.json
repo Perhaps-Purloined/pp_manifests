@@ -4,7 +4,8 @@
     "addon": {
       "repository": "https://github.com/Perhaps-Purloined/pp_addon_manifest",
       "package": "pp_addon_manifest",
-      "package_version": "0.2.0"
+      "package_version": "0.2.0",
+      "format_version": "0.0.2"
     },
     "item": {
       "repository": "https://github.com/Perhaps-Purloined/pp_item_manifest",
