@@ -11,6 +11,11 @@
       "repository": "https://github.com/Perhaps-Purloined/pp_item_manifest",
       "package": "pp_item_manifest",
       "package_version": "0.1.0"
+    },
+    "ase": {
+      "repository": "https://github.com/Perhaps-Purloined/pp_ase_manifest",
+      "package": "pp_ase_manifest",
+      "package_version": "0.1.0"
     }
   }
 }

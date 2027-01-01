@@ -7,6 +7,8 @@ repositories used by Perhaps Purloined:
   [`pp_addon_manifest`](https://github.com/Perhaps-Purloined/pp_addon_manifest).
 - [`item/`](item/) vendors
   [`pp_item_manifest`](https://github.com/Perhaps-Purloined/pp_item_manifest).
+- [`ase/`](ase/) vendors
+  [`pp_ase_manifest`](https://github.com/Perhaps-Purloined/pp_ase_manifest).
 
 The individual repositories remain authoritative for their own formats,
 history, schemas, and releases. This repository pins combinations that have

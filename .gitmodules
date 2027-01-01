@@ -6,3 +6,7 @@
 	path = item
 	url = https://github.com/Perhaps-Purloined/pp_item_manifest.git
 	branch = main
+[submodule "ase"]
+	path = ase
+	url = https://github.com/Perhaps-Purloined/pp_ase_manifest.git
+	branch = main
